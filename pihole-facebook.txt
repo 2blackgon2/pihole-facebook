@@ -1,12 +1,12 @@
-ads-tiktok.com
-ads-tiktok.com.v.tiktokv.com
-ads.tiktok.com
-analytics-tiktok.com
-api-ads.tiktok.com
-api-tiktok.com
-ib.tiktokv.com
-log.tiktokv.com
-log.snssdk.com
-p16-tiktok.com
-scl-16-tiktok.com
-tiktokv.com 
+0.0.0.0 ads-tiktok.com
+0.0.0.0 ads-tiktok.com.v.tiktokv.com
+0.0.0.0 ads.tiktok.com
+0.0.0.0 analytics-tiktok.com
+0.0.0.0 api-ads.tiktok.com
+0.0.0.0 api-tiktok.com
+0.0.0.0 ib.tiktokv.com
+0.0.0.0 log.tiktokv.com
+0.0.0.0 log.snssdk.com
+0.0.0.0 p16-tiktok.com
+0.0.0.0 scl-16-tiktok.com
+0.0.0.0 tiktokv.com 
